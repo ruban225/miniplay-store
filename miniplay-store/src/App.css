@@ -1,0 +1,188 @@
+/* Global styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  text-align: center;
+}
+
+/* App container */
+h1 {
+  margin-top: 20px;
+  color: #222;
+}
+
+/* Game cards */
+div {
+  transition: transform 0.2s;
+}
+
+button {
+  padding: 8px 16px;
+  margin-top: 10px;
+  background-color: #4caf50;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+/* Snake Game Styles */
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.game-canvas {
+  border: 3px solid #444;
+  background: black;
+  margin: 15px 0;
+}
+
+.game-over {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+}
+
+/* Fullscreen Memory Match */
+.memory-fullscreen {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  color: white;
+}
+
+.memory-title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.memory-moves {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.memory-grid-full {
+  display: grid;
+  grid-template-columns: repeat(4, 120px);
+  grid-gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.memory-card-full {
+  width: 120px;
+  height: 120px;
+  background: #1976d2;
+  color: white;
+  font-size: 2.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.memory-card-full.flipped {
+  background: #fff;
+  color: #000;
+  border: 2px solid #1976d2;
+}
+
+.memory-card-full:hover {
+  transform: scale(1.08);
+}
+
+.memory-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.memory-btn {
+  background: #ff9800;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background 0.3s;
+}
+
+.memory-btn:hover {
+  background: #e68900;
+}
+
+/* Snake Game Styles */
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.game-canvas {
+  border: 3px solid #444;
+  background: black;
+  margin: 15px 0;
+}
+
+.game-over {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+}
+
+/* Different Color Guess (Text Version) */
+.color-options-text {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.color-btn-text {
+  background: white;
+  color: #333;
+  border: 2px solid #333;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.color-btn-text:hover {
+  background: #333;
+  color: white;
+  transform: scale(1.05);
+}
+
